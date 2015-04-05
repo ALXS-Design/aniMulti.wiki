@@ -1,6 +1,6 @@
 ## Include Files
 
-To get things up and running, all you will need to include the JavaScript file jquery.animulti.js and the css file jquery.animulti.css, as well as jQuery. 
+To get things up and running, all you will need to include the JavaScript file `jquery.animulti.js` and the css file `jquery.animulti.css`, as well as jQuery. 
 
 ## Invoke Plugin
 
